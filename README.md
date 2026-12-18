@@ -7,7 +7,6 @@ Welcome to the homework exercise for the role of Android Engineer at Redbubble. 
 This project is a partial implementation of the first screen in the following design. It contains a grid of artworks and products.
 
 - [Design mockups](./mockups)
-- [Style guide](https://redbubble.design/foundations/color)
 
 # Next steps...
 
